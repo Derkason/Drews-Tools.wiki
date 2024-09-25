@@ -22,3 +22,10 @@ Please explore this wiki for any and all information on the tools I develop.
 
 ....
 
+
+Social :
+
+
+
+[![Discord](https://github.com/user-attachments/assets/87212816-4e47-408f-9e50-4f6fe66d070a)](https://discord.gg/UK5kuPbUft)
+
