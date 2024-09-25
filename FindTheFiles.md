@@ -6,7 +6,7 @@
 
 
 
-Welcome to FindTheFiles — a comprehensive utility designed to help you search for, analyze, and manage files, folders, programs, browser extensions, Internet Browser homepage overrides and Hidden Files. The tool also includes a basic malware scanning feature, allowing users to check for potentially malicious files or processes on their system. However, note that this malware scan is still in development and is not a professional-grade malware detection tool. Use it with caution.
+Welcome to FindTheFiles — a comprehensive utility designed to help you search for, analyze, and manage files, folders, programs, browser extensions, Internet Browser homepage overrides and Hidden Files. The tool also includes a basic malware scanning feature, allowing users to check for potentially malicious files or processes on their system. **However, note that this malware scan is still in development and is not a professional-grade malware detection tool. Use it with caution.**
 
 FindTheFiles is an all-in-one executable file (FindTheFiles.exe), which packages all necessary components into one convenient program. There's no need to install Python or any external dependencies, making it quick and easy to run on any Windows system.
 
@@ -43,7 +43,7 @@ The malware scan checks for files and running processes that match common malwar
 
 You have the option to display only potentially malicious items or to see all items the tool scanned during its search.
 
-IMPORTANT: This feature is still in its early stages and should not be relied on as a primary malware detection tool.
+**IMPORTANT: This feature is still in its early stages and should not be relied on as a primary malware detection tool.**
 
 **Usage Instructions**
 
@@ -98,9 +98,10 @@ Enhanced malware detection with more advanced heuristics.
 Additional search options and customization for program uninstallation.
 Expanded support for more types of browser extensions and web browsers.
 Detailed reporting for scanned files and folders.
-DISCLAIMER
-The FindTheFiles tool is intended for educational and personal use only. The built-in malware scanner is NOT a replacement for professional antivirus or anti-malware software and should not be relied upon for critical security operations.
 
-By using this tool, you acknowledge that the developers of FindTheFiles are not responsible for any damage or data loss that may occur as a result of using this tool.
+**DISCLAIMER**
+**The FindTheFiles tool is intended for educational and personal use only. The built-in malware scanner is NOT a replacement for professional antivirus or anti-malware software and should not be relied upon for critical security operations.**
 
-Be careful when deleting files or running the malware scanner. Always verify results before proceeding.
+**By using this tool, you acknowledge that the developers of FindTheFiles are not responsible for any damage or data loss that may occur as a result of using this tool.**
+
+**Be careful when deleting files or running the malware scanner. Always verify results before proceeding.**
