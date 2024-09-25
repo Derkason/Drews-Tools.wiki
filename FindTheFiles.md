@@ -93,7 +93,7 @@ All items scanned during the process.
 After reviewing the results, you can decide whether to investigate further, remove files, or close the program.
 IMPORTANT: Always verify any suspicious items flagged by this tool, as the malware detection is rudimentary and may produce false positives. This feature is still under development.
 
-Features Coming in Future Releases
+**Features Coming in Future Releases**
 Enhanced malware detection with more advanced heuristics.
 Additional search options and customization for program uninstallation.
 Expanded support for more types of browser extensions and web browsers.
